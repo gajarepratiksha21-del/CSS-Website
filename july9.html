@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Company Level Task</title>
+
+    <style>
+        body{
+            margin:0;
+            background-image:url("professional-working.jpg");
+            background-repeat:no-repeat;
+            background-size:cover;
+            background-position:center;
+            background-attachment:fixed;
+            font-family:Arial, sans-serif;
+        }
+
+        h1{
+            text-align:center;
+            color:darkorange;
+            font-size:40px;
+        }
+
+        table{
+            margin:auto;
+            background-color:rgba(255,255,255,0.85);
+            border-radius:10px;
+            padding:20px;
+        }
+
+        td{
+            padding:12px;
+            font-size:20px;
+            font-weight:bold;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        select{
+            width:250px;
+            height:30px;
+            font-size:16px;
+        }
+
+        textarea{
+            width:250px;
+            height:80px;
+            font-size:16px;
+        }
+
+        button{
+            width:120px;
+            height:40px;
+            background-color:#0095F6;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:18px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background-color:#1877F2;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h1>Company Level Task</h1>
+<hr>
+
+<form>
+
+<table>
+
+<tr>
+    <td>Name</td>
+    <td><input type="text" placeholder="Enter your name"></td>
+</tr>
+
+<tr>
+    <td>Date of Birth</td>
+    <td><input type="date"></td>
+</tr>
+
+<tr>
+    <td>Gender</td>
+    <td>
+        <input type="radio" name="g"> Male
+        <input type="radio" name="g"> Female
+        <input type="radio" name="g"> Other
+    </td>
+</tr>
+
+<tr>
+    <td>Technology Known</td>
+    <td>
+        <input type="checkbox"> Python
+        <input type="checkbox"> DA
+        <input type="checkbox"> AI
+        <input type="checkbox"> HTML
+    </td>
+</tr>
+
+<tr>
+    <td>Country</td>
+    <td>
+        <select>
+            <option>Select Country</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>Japan</option>
+            <option>Canada</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Address</td>
+    <td>
+        <textarea placeholder="Enter your address"></textarea>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2" align="center">
+        <button>Submit</button>
+    </td>
+</tr>
+
+</table>
+
+</form>
+
+</body>
+</html>
